@@ -1,0 +1,15 @@
+name: codegrees
+on:
+  push:
+    paths: ['codegrees/**', '.github/workflows/codegrees.yml']
+  workflow_dispatch:
+jobs:
+  codegrees:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: cd codegrees && python3 sl2_chars.py 2 3 4 5
+      - run: cd codegrees && python3 sl2_table.py 2 40
