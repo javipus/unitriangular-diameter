@@ -1,0 +1,11 @@
+name: Verify COM completion
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 com-completion/check.py
+      - run: python3 com-completion/census.py
