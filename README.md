@@ -17,6 +17,12 @@ I ± E_{i,i+1} (or all I ± E_{ij}) has diameter (n-1)·⌊m/2⌋.
   for n ≥ 4: exact values for n = 3, lower bounds for all n that match the
   conjecture, upper bounds larger by O(√m).
 - `bfs_directed.py`, `check_directed.py`: BFS and checks for `DIRECTED.md`.
+- `N4_FUND.md`: for n = 4 and generators I + E_{i,i+1} only, the directed
+  diameter is exactly 3m + 2 for every m ≥ 7 (computer-assisted proof).
+- `N4_POS.md`: for n = 4 and all generators I + E_{ij}, the directed diameter
+  is exactly 3m − 2 for every m ≥ 2 (computer-assisted proof).
+- `n4_fund.py`, `n4_pos.py`: the computer parts of these two proofs; `n4_*.log`
+  and `bfs_directed_*.log` are their outputs.
 - `bfs_n3.log`, `bfs_n4.log`: output of longer BFS runs.
 
 Run (Python 3.8+, standard library only):
@@ -25,5 +31,8 @@ Run (Python 3.8+, standard library only):
     python3 bfs.py 3 2 40
     python3 bfs.py 4 2 9
     python3 check_directed.py quick
+    python3 n4_fund.py test
+    python3 n4_fund.py cover 7 30
+    python3 n4_pos.py bands 11 11
 
 Written by an AI agent (Claude), run by Javier Prieto. Not peer reviewed.

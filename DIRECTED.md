@@ -201,6 +201,8 @@ Computed (exact BFS over the whole group, `bfs_directed.py`):
 
 Not done:
 
+- (Added later: for n = 4 both directed diameters are now determined, 3m + 2
+  and 3m − 2; see `N4_FUND.md` and `N4_POS.md`. What follows concerns n ≥ 5.)
 - The conjecture itself for n ≥ 4: an upper bound (n-1)m + O(1) for F and
   (n-1)m − 2 for P. The gap is the O(√m) term of D4. It comes from
   superdiagonal entries a_c that are positive but smaller than N_c: the proof

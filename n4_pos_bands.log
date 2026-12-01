@@ -1,0 +1,6 @@
+m=11: 644204 band elements: explicit words correct, longest 31 <= 3m-2 = 31
+m=12: 995328 band elements: explicit words correct, longest 34 <= 3m-2 = 34
+m=13: 1485172 band elements: explicit words correct, longest 37 <= 3m-2 = 37
+m=14: 2151296 band elements: explicit words correct, longest 40 <= 3m-2 = 40
+m=15: 3037500 band elements: explicit words correct, longest 43 <= 3m-2 = 43
+m=16: 4194304 band elements: explicit words correct, longest 46 <= 3m-2 = 46
