@@ -1,0 +1,17 @@
+name: sn-diameters
+on:
+  push:
+    paths: ['sn-diameters/**', '.github/workflows/sn.yml']
+  workflow_dispatch:
+jobs:
+  sn-diameters:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: cd sn-diameters && python3 check_01i.py bfs 3 8
+      - run: cd sn-diameters && python3 check_01i.py types 3 40
+      - run: cd sn-diameters && python3 check_01i_inv.py 3 8
+      - run: cd sn-diameters && python3 check_insert.py 2 7
