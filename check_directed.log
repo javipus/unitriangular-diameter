@@ -1,0 +1,30 @@
+D1 ok: n=3, m=2..40: fund diameter 2m, pos diameter 2m-2
+D2 ok: fund n=4 m=2: witness at distance 8 >= 8; diameter 8
+D2 ok: fund n=4 m=3: witness at distance 11 >= 11; diameter 12
+D2 ok: fund n=4 m=4: witness at distance 14 >= 14; diameter 16
+D2 ok: fund n=4 m=5: witness at distance 17 >= 17; diameter 17
+D2 ok: fund n=4 m=6: witness at distance 20 >= 20; diameter 21
+D2 ok: fund n=4 m=7: witness at distance 23 >= 23; diameter 23
+D2 ok: fund n=4 m=8: witness at distance 26 >= 26; diameter 26
+D2 ok: fund n=5 m=2: witness at distance 10 >= 10; diameter 12
+D2 ok: fund n=5 m=3: witness at distance 14 >= 14; diameter 18
+D2 ok: fund n=5 m=4: witness at distance 18 >= 18; diameter 21
+D3 ok: pos  n=4 m=2: witness at distance 4 >= 4; diameter 4
+D3 ok: pos  n=4 m=3: witness at distance 7 >= 7; diameter 7
+D3 ok: pos  n=4 m=4: witness at distance 10 >= 10; diameter 10
+D3 ok: pos  n=4 m=5: witness at distance 13 >= 13; diameter 13
+D3 ok: pos  n=4 m=6: witness at distance 16 >= 16; diameter 16
+D3 ok: pos  n=4 m=7: witness at distance 19 >= 19; diameter 19
+D3 ok: pos  n=4 m=8: witness at distance 22 >= 22; diameter 22
+D3 ok: pos  n=5 m=3: witness at distance 10 >= 10; diameter 11
+D3 ok: pos  n=5 m=4: witness at distance 14 >= 14; diameter 15
+D4 ok: n=3 m=2: N=1, longest word 4 <= (n-1)(m+N-1) = 4
+D4 ok: n=3 m=7: N=3, longest word 17 <= (n-1)(m+N-1) = 18
+D4 ok: n=3 m=11: N=4, longest word 27 <= (n-1)(m+N-1) = 28
+D4 ok: n=4 m=32: N=32, longest word 168 <= (n-1)(m+N-1) = 189
+D4 ok: n=4 m=67: N=67, longest word 341 <= (n-1)(m+N-1) = 399
+D4 ok: n=4 m=161: N=103, longest word 690 <= (n-1)(m+N-1) = 789
+D4 ok: n=5 m=440: N=440, longest word 2783 <= (n-1)(m+N-1) = 3516
+D4 ok: n=5 m=883: N=618, longest word 4998 <= (n-1)(m+N-1) = 6000
+D4 ok: n=5 m=2201: N=1228, longest word 11662 <= (n-1)(m+N-1) = 13712
+ALL DIRECTED CHECKS PASSED

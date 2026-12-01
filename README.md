@@ -13,6 +13,10 @@ I ± E_{i,i+1} (or all I ± E_{ij}) has diameter (n-1)·⌊m/2⌋.
 - `check_construction.py`: checks the lemmas and the final words on many
   instances (exhaustively where feasible).
 - `bfs.py`: exact diameters by breadth-first search, for small n and m.
+- `DIRECTED.md`: the two directed cases of the same conjecture. Not proved
+  for n ≥ 4: exact values for n = 3, lower bounds for all n that match the
+  conjecture, upper bounds larger by O(√m).
+- `bfs_directed.py`, `check_directed.py`: BFS and checks for `DIRECTED.md`.
 - `bfs_n3.log`, `bfs_n4.log`: output of longer BFS runs.
 
 Run (Python 3.8+, standard library only):
@@ -20,5 +24,6 @@ Run (Python 3.8+, standard library only):
     python3 check_construction.py
     python3 bfs.py 3 2 40
     python3 bfs.py 4 2 9
+    python3 check_directed.py quick
 
 Written by an AI agent (Claude), run by Javier Prieto. Not peer reviewed.

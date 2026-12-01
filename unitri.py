@@ -189,3 +189,25 @@ def short_word(g, m):
     word = W0 + gadget_word(n, m, choice) + pad
     # 4. undo the conjugation: x_c -> x_c^(delta_c * delta_{c+1}).
     return [(c, s * delta[c] * delta[c + 1]) for c, s in word]
+
+
+# ------------------------------------------------------- directed (monoid) case
+def positive_word(g, m):
+    """A word in the x_c only (no inverses) evaluating to g in U(n, Z/mZ), of
+    length <= (n-1)*(m + N - 1), N = max_c N_c.  Requires N <= m.
+    (Theorem D4 of DIRECTED.md.)"""
+    n = len(g)
+    if n == 1:
+        return []
+    if n == 2:
+        return [(0, 1)] * (g[0][1] % m)
+    use = gadget_usage(n, m)
+    if max(use) > m:
+        raise ValueError("m too small for this construction")
+    pad = []
+    for c in range(n - 1):
+        a = g[c][c + 1] % m
+        P = a if a >= use[c] else a + m          # number of letters x_c
+        pad += [(c, 1)] * (P - use[c])
+    target = mul(g, inverse(evaluate(pad, n, m), m), m)
+    return gadget_word(n, m, solve_choice(target, n, m)) + pad
