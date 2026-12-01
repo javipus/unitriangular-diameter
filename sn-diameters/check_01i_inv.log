@@ -1,0 +1,7 @@
+n=3 |A_n|=3 diameter=1 floor((3n-6)/2)=1 elements where m+c != BFS: 0
+n=4 |A_n|=12 diameter=3 floor((3n-6)/2)=3 elements where m+c != BFS: 0
+n=5 |A_n|=60 diameter=4 floor((3n-6)/2)=4 elements where m+c != BFS: 0
+n=6 |A_n|=360 diameter=6 floor((3n-6)/2)=6 elements where m+c != BFS: 0
+n=7 |A_n|=2520 diameter=7 floor((3n-6)/2)=7 elements where m+c != BFS: 0
+n=8 |A_n|=20160 diameter=9 floor((3n-6)/2)=9 elements where m+c != BFS: 0
+n=9 |A_n|=181440 diameter=10 floor((3n-6)/2)=10 elements where m+c != BFS: 0

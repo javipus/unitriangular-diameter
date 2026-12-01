@@ -1,0 +1,7 @@
+n=3 |A_n|=3 diameter=2 closed form=2 elements where formula != BFS: 0
+n=4 |A_n|=12 diameter=4 closed form=4 elements where formula != BFS: 0
+n=5 |A_n|=60 diameter=5 closed form=5 elements where formula != BFS: 0
+n=6 |A_n|=360 diameter=6 closed form=6 elements where formula != BFS: 0
+n=7 |A_n|=2520 diameter=8 closed form=8 elements where formula != BFS: 0
+n=8 |A_n|=20160 diameter=10 closed form=10 elements where formula != BFS: 0
+n=9 |A_n|=181440 diameter=11 closed form=11 elements where formula != BFS: 0
