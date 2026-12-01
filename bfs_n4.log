@@ -1,0 +1,16 @@
+# python3 bfs.py 4 2 16
+n=4 m=2 diameter=8 (n-1)*floor(m/2)=3 LARGER
+n=4 m=3 diameter=8 (n-1)*floor(m/2)=3 LARGER
+n=4 m=4 diameter=10 (n-1)*floor(m/2)=6 LARGER
+n=4 m=5 diameter=10 (n-1)*floor(m/2)=6 LARGER
+n=4 m=6 diameter=13 (n-1)*floor(m/2)=9 LARGER
+n=4 m=7 diameter=12 (n-1)*floor(m/2)=9 LARGER
+n=4 m=8 diameter=14 (n-1)*floor(m/2)=12 LARGER
+n=4 m=9 diameter=13 (n-1)*floor(m/2)=12 LARGER
+n=4 m=10 diameter=16 (n-1)*floor(m/2)=15 LARGER
+n=4 m=11 diameter=15 (n-1)*floor(m/2)=15 EQUAL
+n=4 m=12 diameter=18 (n-1)*floor(m/2)=18 EQUAL
+n=4 m=13 diameter=18 (n-1)*floor(m/2)=18 EQUAL
+n=4 m=14 diameter=21 (n-1)*floor(m/2)=21 EQUAL
+n=4 m=15 diameter=21 (n-1)*floor(m/2)=21 EQUAL
+n=4 m=16 diameter=24 (n-1)*floor(m/2)=24 EQUAL
