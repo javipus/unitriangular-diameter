@@ -1,0 +1,23 @@
+name: check
+on: [push, pull_request]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check the construction of the proof
+        run: python3 check_construction.py 5
+      - name: BFS diameters, n = 3 (Theorem 2 for m <= 40)
+        run: |
+          python3 bfs.py 3 2 40 | tee n3.txt
+          test "$(grep -c EQUAL n3.txt)" = "33"
+          test "$(grep -c LARGER n3.txt)" = "6"
+          ! grep -E 'm=([8-9]|[1-4][0-9]) .*LARGER' n3.txt
+      - name: BFS diameters, n = 4, m <= 11
+        run: |
+          python3 bfs.py 4 2 11 | tee n4.txt
+          grep -q 'm=10 diameter=16 .*LARGER' n4.txt
+          grep -q 'm=11 diameter=15 .*EQUAL' n4.txt
