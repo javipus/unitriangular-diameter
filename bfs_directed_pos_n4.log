@@ -1,4 +1,0 @@
-mode=pos n=4 m=9 diameter=25 (n-1)*m=27 diff=-2 farthest=332
-mode=pos n=4 m=10 diameter=28 (n-1)*m=30 diff=-2 farthest=459
-mode=pos n=4 m=11 diameter=31 (n-1)*m=33 diff=-2 farthest=615
-mode=pos n=4 m=12 diameter=34 (n-1)*m=36 diff=-2 farthest=803

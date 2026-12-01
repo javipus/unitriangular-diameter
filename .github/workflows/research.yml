@@ -1,0 +1,13 @@
+name: Reproduce research checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Recover pendant orientations from connected cuts
+        run: python3 one-leaf-combs/check.py
+      - name: Check finite-horizon Bellman inequalities
+        run: python3 berry-bandit/search.py
