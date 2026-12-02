@@ -1,0 +1,7 @@
+bfs n=3: 3 even permutations, Phi <= d <= F everywhere, d == F for 3, diameter 2 == floor(n^2/4)
+bfs n=4: 12 even permutations, Phi <= d <= F everywhere, d == F for 12, diameter 4 == floor(n^2/4)
+bfs n=5: 60 even permutations, Phi <= d <= F everywhere, d == F for 60, diameter 6 == floor(n^2/4)
+bfs n=6: 360 even permutations, Phi <= d <= F everywhere, d == F for 357, diameter 9 == floor(n^2/4)
+bfs n=7: 2520 even permutations, Phi <= d <= F everywhere, d == F for 2457, diameter 12 == floor(n^2/4)
+bfs n=8: 20160 even permutations, Phi <= d <= F everywhere, d == F for 19202, diameter 16 == floor(n^2/4)
+bfs n=9: 181440 even permutations, Phi <= d <= F everywhere, d == F for 168487, diameter 20 == floor(n^2/4)

@@ -1,0 +1,1 @@
+random: 2000 permutations of size <= 30 sorted, F decreased at every step; cases {'A': 70169, 'B': 4011, 'C': 3403, 'D0': 3828, 'D1': 3346, 'D2': 460, 'D3': 647, 'D4': 36, 'D5': 306, 'D6': 24, 'D7': 2}

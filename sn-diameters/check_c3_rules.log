@@ -1,0 +1,8 @@
+rules n=3: every move lowers F; max F = max Phi = 2 == floor(n^2/4); cases {'A': 1, 'D0': 1}
+rules n=4: every move lowers F; max F = max Phi = 4 == floor(n^2/4); cases {'A': 3, 'B': 2, 'C': 2, 'D0': 3, 'D1': 1}
+rules n=5: every move lowers F; max F = max Phi = 6 == floor(n^2/4); cases {'A': 15, 'B': 12, 'C': 8, 'D0': 16, 'D1': 4, 'D2': 2, 'D3': 2}
+rules n=6: every move lowers F; max F = max Phi = 9 == floor(n^2/4); cases {'A': 83, 'B': 93, 'C': 49, 'D0': 87, 'D1': 22, 'D2': 13, 'D3': 10, 'D5': 1, 'D6': 1}
+rules n=7: every move lowers F; max F = max Phi = 12 == floor(n^2/4); cases {'A': 578, 'B': 669, 'C': 317, 'D0': 606, 'D1': 146, 'D2': 101, 'D3': 86, 'D4': 3, 'D5': 7, 'D6': 6}
+rules n=8: every move lowers F; max F = max Phi = 16 == floor(n^2/4); cases {'A': 4607, 'B': 5520, 'C': 2532, 'D0': 4818, 'D1': 1146, 'D2': 771, 'D3': 636, 'D4': 35, 'D5': 50, 'D6': 44}
+rules n=9: every move lowers F; max F = max Phi = 20 == floor(n^2/4); cases {'A': 41455, 'B': 49824, 'C': 22488, 'D0': 43348, 'D1': 10284, 'D2': 6974, 'D3': 5876, 'D4': 374, 'D5': 434, 'D6': 381, 'D7': 1}
+rules n=10: every move lowers F; max F = max Phi = 25 == floor(n^2/4); cases {'A': 414519, 'B': 500180, 'C': 225212, 'D0': 433410, 'D1': 102760, 'D2': 68895, 'D3': 57696, 'D4': 3752, 'D5': 4232, 'D6': 3735, 'D7': 8}
