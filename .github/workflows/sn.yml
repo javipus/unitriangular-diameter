@@ -15,3 +15,6 @@ jobs:
       - run: cd sn-diameters && python3 check_01i.py types 3 40
       - run: cd sn-diameters && python3 check_01i_inv.py 3 8
       - run: cd sn-diameters && python3 check_insert.py 2 7
+      - run: cd sn-diameters && python3 check_c3.py bfs 3 8
+      - run: cd sn-diameters && python3 check_c3.py rules 3 8
+      - run: cd sn-diameters && python3 check_c3.py random 500 30
